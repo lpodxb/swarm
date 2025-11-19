@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=AI Trading Swarm
+Comment=Advanced AI-powered cryptocurrency trading system
+Exec=/home/lpo/ai-trading-swarm-enhanced/run.sh
+Icon=/home/lpo/ai-trading-swarm-enhanced/resources/icon.png
+Terminal=false
+Categories=Office;Finance;
+Keywords=trading;crypto;ai;bot;
